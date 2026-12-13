@@ -1,0 +1,10 @@
+name = input("Enter Student Name: ")
+age = int(input("Enter Age: "))
+department = input("Enter Department: ")
+cgpa = float(input("Enter CGPA: "))
+
+print("Student Details")
+print("Name:", name)
+print("Age:", age)
+print("Department:", department)
+print("CGPA:", cgpa)
